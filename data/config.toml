@@ -1,7 +1,7 @@
 [app]
 app_url = "http://127.0.0.1:8000"
 app_key = "grok2api"
-api_key = ""
+api_key = "grok2api"
 public_enabled = true
 public_key = ""
 image_format = "url"
@@ -14,8 +14,8 @@ dynamic_statsig = true
 filter_tags = ["xaiartifact","xai:tool_usage_card","grok:render"]
 
 [proxy]
-base_proxy_url = ""
-asset_proxy_url = ""
+base_proxy_url = "http://127.0.0.1:7891"
+asset_proxy_url = "http://127.0.0.1:7891"
 cf_clearance = ""
 browser = "chrome136"
 user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
